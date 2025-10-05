@@ -1,0 +1,230 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #42a5f5, #1565c0);
+    color: #fff;
+}
+
+header {
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(21, 101, 192, 0.85);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(8px);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+header div {
+    font-size: 16px;
+}
+
+.btn-logout {
+    background: #e53935;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #fff;
+    transition: all 0.3s;
+}
+
+.btn-logout:hover {
+    background: #d32f2f;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px 40px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px 20px;
+    border-radius: 20px;
+    text-align: center;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card h2 {
+    margin: 0;
+    font-size: 36px;
+}
+
+.card p {
+    margin: 5px 0 0;
+    font-size: 16px;
+    color: #e0e0e0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 40px;
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    color: #fff;
+}
+
+th {
+    background: rgba(0, 0, 0, 0.2);
+    font-weight: 600;
+}
+
+tr:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #fff;
+    transition: all 0.3s;
+}
+
+.btn-download {
+    background: #43a047;
+}
+
+.btn-download:hover {
+    background: #66bb6a;
+    transform: translateY(-2px);
+}
+
+.badges {
+    display: flex;
+    gap: 20px;
+    padding: 20px 40px;
+    flex-wrap: wrap;
+}
+
+.badge {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 15px 20px;
+    text-align: center;
+    width: 150px;
+    transition: all 0.3s;
+}
+
+.badge.earned {
+    background: #ffd700;
+    color: #000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    transform: scale(1.05);
+}
+
+.badge h3 {
+    margin: 10px 0 0;
+    font-size: 16px;
+}
+
+.comments {
+    padding: 20px 40px;
+    display: grid;
+    gap: 15px;
+}
+
+.comment-card {
+    background: rgba(0, 0, 0, 0.2);
+    padding: 15px;
+    border-radius: 16px;
+    transition: all 0.3s;
+}
+
+.comment-card:hover {
+    background: rgba(0, 0, 0, 0.3);
+    transform: translateY(-3px);
+}
+
+.comment-card strong {
+    font-weight: bold;
+}
+
+.comment-card em {
+    font-style: italic;
+    color: #e0e0e0;
+}
+
+.comment-card p {
+    margin: 5px 0 0;
+    color: #fff;
+}
+
+canvas {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px 40px;
+    max-width: 100%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.chart-container {
+    position: relative;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 20px;
+    margin: 20px 40px;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .cards, .badges, .comments {
+        padding: 15px;
+    }
+
+    .card, .badge {
+        width: 100%;
+        min-width: unset;
+    }
+
+    table, canvas, .chart-container {
+        margin: 15px;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .card h2 {
+        font-size: 28px;
+    }
+
+    .badge h3 {
+        font-size: 14px;
+    }
+}

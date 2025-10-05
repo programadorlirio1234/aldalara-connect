@@ -1,0 +1,283 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #42a5f5, #1565c0);
+    color: #fff;
+}
+
+header {
+    background: rgba(21, 101, 192, 0.85);
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+header .user-info {
+    font-size: 16px;
+}
+
+header a {
+    color: #fbc02d;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+.btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #fff;
+    transition: all 0.3s;
+    margin-right: 5px;
+}
+
+.btn-logout {
+    background: #e53935;
+}
+
+.btn-logout:hover {
+    background: #d32f2f;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.btn-fav {
+    background: #fbc02d;
+    color: #000;
+}
+
+.btn-fav.active {
+    background: #ffb300;
+}
+
+.btn-fav:hover {
+    background: #f9a825;
+    transform: translateY(-2px);
+}
+
+.btn-view {
+    background: #43a047;
+}
+
+.btn-view:hover {
+    background: #388e3c;
+    transform: translateY(-2px);
+}
+
+.btn-delete {
+    background: #e53935;
+}
+
+.btn-delete:hover {
+    background: #d32f2f;
+    transform: translateY(-2px);
+}
+
+main {
+    padding: 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.project-info {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(6px);
+}
+
+.project-info p {
+    font-size: 16px;
+    color: #e0e0e0;
+    margin: 10px 0;
+}
+
+.project-info a {
+    color: #fbc02d;
+    text-decoration: none;
+}
+
+.project-info a:hover {
+    text-decoration: underline;
+}
+
+.materials, .comments {
+    margin-top: 20px;
+}
+
+h2 {
+    margin-top: 30px;
+    color: #fff;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: left;
+    color: #fff;
+}
+
+th {
+    background: rgba(0, 0, 0, 0.2);
+    font-weight: 600;
+}
+
+.comment-form textarea {
+    width: 100%;
+    height: 60px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    resize: vertical;
+    background: #fff;
+    color: #333;
+}
+
+.comment-form button {
+    background: #43a047;
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.comment-form button:hover {
+    background: #388e3c;
+    transform: translateY(-2px);
+}
+
+.comment-item {
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+.comment-item strong {
+    color: #fbc02d;
+}
+
+.comment-item p {
+    margin: 5px 0;
+    color: #e0e0e0;
+}
+
+.comment-item small {
+    color: #b0c4de;
+}
+
+#projectModal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: #fff;
+    color: #333;
+    padding: 20px;
+    border-radius: 12px;
+    width: 400px;
+    max-width: 90%;
+}
+
+.modal-content h2 {
+    margin-top: 0;
+    color: #0d47a1;
+}
+
+.modal-content input,
+.modal-content textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.modal-content button {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.modal-content .btn-save {
+    background: #43a047;
+    color: #fff;
+}
+
+.modal-content .btn-save:hover {
+    background: #388e3c;
+}
+
+.modal-content .btn-cancel {
+    background: #e53935;
+    color: #fff;
+}
+
+.modal-content .btn-cancel:hover {
+    background: #d32f2f;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .project-info, .materials, .comments {
+        padding: 15px;
+    }
+
+    table, .comment-form textarea {
+        font-size: 14px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+
+    .modal-content {
+        width: 90%;
+    }
+}
